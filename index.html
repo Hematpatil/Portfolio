@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hemant Patil — Portfolio</title>
+  <meta name="description" content="Portfolio of Hemant Patil — Computer Science student and front-end enthusiast." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <!-- Three.js for 3D background -->
+  <script defer src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas id="bg"></canvas>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#">HP</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <h1 class="reveal">Hemant Patil</h1>
+        <p class="subtitle reveal">Computer Science Student & Front-End Enthusiast</p>
+        <p class="meta reveal">
+          <span>📍 Pune</span>
+          <span>•</span>
+          <a href="tel:+919511741825">+91 95117 41825</a>
+          <span>•</span>
+          <a href="mailto:hemantpatil0409@gmail.com">hemantpatil0409@gmail.com</a>
+          <span>•</span>
+          <a href="#" aria-label="LinkedIn profile (add your URL)">LinkedIn</a>
+        </p>
+        <div class="cta reveal">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Hire Me</a>
+        </div>
+      </div>
+      <div class="hero-card tilt reveal" aria-hidden="true">
+        <div class="card-inner">
+          <div class="gloss"></div>
+          <div class="avatar">HP</div>
+          <div class="name">Hemant Patil</div>
+          <div class="role">Front-End / CS</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <h2 class="section-title reveal">About</h2>
+      <p class="reveal">
+        Dedicated computer science student driven to continuously enhance coding and design skills to create
+        innovative solutions. Eager to apply academic learnings to real-world development, collaborate with teams,
+        and adapt quickly to new technologies.
+      </p>
+    </section>
+
+    <section id="skills" class="container section">
+      <h2 class="section-title reveal">Skills</h2>
+      <div class="grid skills-grid">
+        <div class="chip">Java</div>
+        <div class="chip">Python</div>
+        <div class="chip">HTML</div>
+        <div class="chip">CSS</div>
+        <div class="chip">JavaScript (Basic)</div>
+        <div class="chip">MySQL</div>
+        <div class="chip">SDLC</div>
+        <div class="chip">STLC</div>
+        <div class="chip">Communication</div>
+        <div class="chip">Problem Solving</div>
+        <div class="chip">Teamwork</div>
+      </div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="grid cards">
+        <article class="card tilt reveal">
+          <div class="card-body">
+            <h3>Sticky Button UI</h3>
+            <p>A responsive sticky-button web interface using HTML & CSS focused on clean visuals and intuitive navigation.</p>
+          </div>
+        </article>
+
+        <article class="card tilt reveal">
+          <div class="card-body">
+            <h3>Calculator (Web)</h3>
+            <p>A simple web calculator built with HTML & CSS showcasing layout techniques and UI polish.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="container section">
+      <h2 class="section-title reveal">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="dot"></div>
+          <div>
+            <h3>B.Sc. Computer Science</h3>
+            <p>Pratap College, Amalner (NMU) — Aug 2021 – May 2025</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="dot"></div>
+          <div>
+            <h3>Higher Secondary Education</h3>
+            <p>Pratap College, Amalner — May 2021</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="dot"></div>
+          <div>
+            <h3>Secondary Education</h3>
+            <p>K.J.P.S.P. Madhyamik Vidyalaya, Bhamare — Apr 2019</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2 class="section-title reveal">Contact</h2>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Hemant Patil. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
